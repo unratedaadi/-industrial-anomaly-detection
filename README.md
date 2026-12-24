@@ -140,3 +140,4 @@ python tune_threshold.py dinov2 screw
 
 *Built as an undergraduate thesis project. The contribution is a controlled comparative
 study and a rigorous, leakage-free evaluation protocol — not a new state-of-the-art method.*
+# -industrial-anomaly-detection
